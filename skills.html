@@ -1,0 +1,205 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Skills | Rakshitha</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #333;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background: #1e40af;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .skill-card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-card h2 {
+            color: #1e3a8a;
+            margin-bottom: 12px;
+        }
+
+        .skill-card p {
+            line-height: 1.8;
+        }
+
+        .bar {
+            background: #dbeafe;
+            height: 12px;
+            border-radius: 10px;
+            margin-top: 15px;
+            overflow: hidden;
+        }
+
+        .progress {
+            background: #2563eb;
+            height: 12px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            .container {
+                margin: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>My Technical Skills</h1>
+        <p>My Knowledge and Abilities</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Skills Section -->
+    <div class="container">
+
+        <div class="skill-card">
+            <h2>Java</h2>
+            <p>
+                Basic knowledge of Java programming,
+                object-oriented programming concepts
+                and problem solving.
+            </p>
+
+            <div class="bar">
+                <div class="progress" style="width:65%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>Python</h2>
+            <p>
+                Knowledge of Python syntax, basic programming,
+                data types and problem-solving concepts.
+            </p>
+
+            <div class="bar">
+                <div class="progress" style="width:60%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>HTML</h2>
+            <p>
+                Knowledge of creating web pages using HTML
+                elements, forms, tables and webpage structure.
+            </p>
+
+            <div class="bar">
+                <div class="progress" style="width:75%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>CSS</h2>
+            <p>
+                Knowledge of webpage styling, colors,
+                layouts, animations and responsive design.
+            </p>
+
+            <div class="bar">
+                <div class="progress" style="width:70%"></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h2>Cloud Computing</h2>
+            <p>
+                Knowledge of cloud computing concepts,
+                cloud services, storage, virtualization
+                and cloud-based technologies.
+            </p>
+
+            <div class="bar">
+                <div class="progress" style="width:60%"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Rakshitha | Personal Portfolio Website</p>
+    </footer>
+
+</body>
+</html>

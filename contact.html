@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me | Rakshitha</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            color: #333;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background: #1e40af;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .contact-box {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+            line-height: 2;
+        }
+
+        .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 7px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 18px;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #172554;
+        }
+
+        #message {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 600px) {
+            .container {
+                margin: 15px;
+            }
+
+            nav a {
+                margin: 6px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Contact Me</h1>
+        <p>Get in Touch With Me</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="skills.html">Skills</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="contact-box">
+
+            <h2>My Contact Information</h2>
+
+            <div class="contact-info">
+                <p><b>Name:</b> Rakshitha</p>
+
+                <p><b>Email:</b>
+                    <a href="mailto:rakshithasgowda1867@gmail.com">
+                        rakshithasgowda1867@gmail.com
+                    </a>
+                </p>
+
+                <p><b>Phone:</b>
+                    <a href="tel:8073562154">8073562154</a>
+                </p>
+
+                <p><b>Address:</b>
+                    Velurshed, Jannapura, Bhadravathi
+                </p>
+            </div>
+
+            <hr>
+
+            <br>
+
+            <h2>Send Me a Message</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="subject">Subject</label>
+                <input type="text" id="subject"
+                       placeholder="Enter subject" required>
+
+                <label for="msg">Your Message</label>
+                <textarea id="msg"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">Submit Message</button>
+
+                <p id="message"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Rakshitha | Personal Portfolio Website</p>
+    </footer>
+
+    <script>
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let subject = document.getElementById("subject").value.trim();
+            let msg = document.getElementById("msg").value.trim();
+
+            let message = document.getElementById("message");
+
+            if (name === "" || email === "" ||
+                subject === "" || msg === "") {
+
+                message.style.color = "red";
+                message.innerHTML = "Please fill in all fields.";
+
+            } else {
+
+                message.style.color = "green";
+                message.innerHTML =
+                    "Thank you, " + name +
+                    "! Your message has been submitted successfully.";
+
+                document.getElementById("contactForm").reset();
+            }
+
+        });
+    </script>
+
+</body>
+</html>
